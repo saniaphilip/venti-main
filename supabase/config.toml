@@ -1,0 +1,9 @@
+project_id = "uzdexqvplijuhchjyogw"
+
+[auth]
+site_url = "http://localhost:8080"
+additional_redirect_urls = ["https://lovable.dev"]
+jwt_expiry = 3600
+
+[functions.generate-roast]
+verify_jwt = false
